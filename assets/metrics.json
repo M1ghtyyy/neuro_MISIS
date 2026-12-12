@@ -1,0 +1,378 @@
+{
+  "representative": {
+    "nominal": {
+      "baseline": {
+        "rmse_deg": 0.11007297978125068,
+        "mae_deg": 0.06635023597376441,
+        "peak_error_deg": 0.35871529822943116,
+        "p95_abs_error_deg": 0.30910890992165746,
+        "rms_damping_rate": 1.30586382604092,
+        "fallback_fraction": 0.0,
+        "within_5deg_fraction": 1.0,
+        "damping_rmse": 0.061211337989590914
+      },
+      "neural": {
+        "rmse_deg": 0.13319044808937347,
+        "mae_deg": 0.08077649632231854,
+        "peak_error_deg": 0.4951344630236681,
+        "p95_abs_error_deg": 0.3427963106347261,
+        "rms_damping_rate": 1.2662289341319481,
+        "fallback_fraction": 0.0,
+        "within_5deg_fraction": 1.0,
+        "damping_rmse": 0.06638545549041176
+      }
+    },
+    "load_step": {
+      "baseline": {
+        "rmse_deg": 1.1578840691102041,
+        "mae_deg": 0.7804947853939016,
+        "peak_error_deg": 3.251036244882617,
+        "p95_abs_error_deg": 2.5836650322957015,
+        "rms_damping_rate": 1.30586382604092,
+        "fallback_fraction": 0.0,
+        "within_5deg_fraction": 1.0,
+        "recovery_s": 0.6499999999999999,
+        "post_event_rmse_deg": 1.4159555569472335,
+        "damping_rmse": 0.5134263402569139,
+        "post_event_damping_rmse": 0.6272821613316013
+      },
+      "neural": {
+        "rmse_deg": 0.2534702926479514,
+        "mae_deg": 0.11986680807070534,
+        "peak_error_deg": 1.5875585114893616,
+        "p95_abs_error_deg": 0.41621950463936364,
+        "rms_damping_rate": 1.7084426752024313,
+        "fallback_fraction": 0.0,
+        "within_5deg_fraction": 1.0,
+        "recovery_s": 0.2200000000000002,
+        "post_event_rmse_deg": 0.2912999115259286,
+        "damping_rmse": 0.10343371480641712,
+        "post_event_damping_rmse": 0.11825764296555452
+      }
+    },
+    "terrain_change": {
+      "baseline": {
+        "rmse_deg": 0.6413110622696016,
+        "mae_deg": 0.4167478160141914,
+        "peak_error_deg": 1.9341077900790153,
+        "p95_abs_error_deg": 1.546310931307091,
+        "rms_damping_rate": 1.30586382604092,
+        "fallback_fraction": 0.0,
+        "within_5deg_fraction": 1.0,
+        "recovery_s": 0.5100000000000002,
+        "post_event_rmse_deg": 0.7822822721068842,
+        "damping_rmse": 0.6481566901475221,
+        "post_event_damping_rmse": 0.7924888039140942
+      },
+      "neural": {
+        "rmse_deg": 0.17584512529158716,
+        "mae_deg": 0.07530169642145863,
+        "peak_error_deg": 1.1692184281077647,
+        "p95_abs_error_deg": 0.3535593559617852,
+        "rms_damping_rate": 1.7725538670658494,
+        "fallback_fraction": 0.0,
+        "within_5deg_fraction": 1.0,
+        "recovery_s": 0.1499999999999999,
+        "post_event_rmse_deg": 0.18682526563286742,
+        "damping_rmse": 0.11327909741995804,
+        "post_event_damping_rmse": 0.1309505850435936
+      }
+    },
+    "sensor_drift": {
+      "baseline": {
+        "rmse_deg": 0.8369471895275906,
+        "mae_deg": 0.5642954697162317,
+        "peak_error_deg": 2.261781590587428,
+        "p95_abs_error_deg": 1.9539180831203096,
+        "rms_damping_rate": 1.30586382604092,
+        "fallback_fraction": 0.0,
+        "within_5deg_fraction": 1.0,
+        "recovery_s": 0.6099999999999999,
+        "post_event_rmse_deg": 1.022450992984518,
+        "damping_rmse": 0.37237257110579214,
+        "post_event_damping_rmse": 0.45411539205581075,
+        "fault_detection_s": null
+      },
+      "neural": {
+        "rmse_deg": 0.7614417234591055,
+        "mae_deg": 0.5133603568793476,
+        "peak_error_deg": 2.094910707653287,
+        "p95_abs_error_deg": 1.7972822737301253,
+        "rms_damping_rate": 1.6998388259622028,
+        "fallback_fraction": 0.6023294509151415,
+        "within_5deg_fraction": 1.0,
+        "recovery_s": 0.16999999999999993,
+        "post_event_rmse_deg": 0.926030386157689,
+        "damping_rmse": 0.3623044559982233,
+        "post_event_damping_rmse": 0.44122955100868244,
+        "fault_detection_s": 0.3799999999999999
+      }
+    },
+    "packet_loss": {
+      "baseline": {
+        "rmse_deg": 0.8369471895275906,
+        "mae_deg": 0.5642954697162317,
+        "peak_error_deg": 2.261781590587428,
+        "p95_abs_error_deg": 1.9539180831203096,
+        "rms_damping_rate": 1.30586382604092,
+        "fallback_fraction": 0.0,
+        "within_5deg_fraction": 1.0,
+        "recovery_s": 0.6099999999999999,
+        "post_event_rmse_deg": 1.022450992984518,
+        "damping_rmse": 0.37237257110579214,
+        "post_event_damping_rmse": 0.45411539205581075,
+        "stale_detection_s": null
+      },
+      "neural": {
+        "rmse_deg": 0.19792472404546763,
+        "mae_deg": 0.10899720379836736,
+        "peak_error_deg": 1.1798776692530286,
+        "p95_abs_error_deg": 0.3917074766247554,
+        "rms_damping_rate": 1.6847509316951093,
+        "fallback_fraction": 0.019966722129783693,
+        "within_5deg_fraction": 1.0,
+        "recovery_s": 0.18000000000000016,
+        "post_event_rmse_deg": 0.21743369618930533,
+        "damping_rmse": 0.1235810638083366,
+        "post_event_damping_rmse": 0.14435991879546123,
+        "stale_detection_s": 0.040000000000000036
+      }
+    }
+  },
+  "repeated": {
+    "nominal": {
+      "baseline": {
+        "rmse_deg": {
+          "mean": 0.34952787782309175,
+          "ci95": 0.07573730756546965,
+          "n": 20,
+          "missing": 0
+        },
+        "peak_error_deg": {
+          "mean": 0.8191541155544269,
+          "ci95": 0.15542515350441785,
+          "n": 20,
+          "missing": 0
+        },
+        "p95_abs_error_deg": {
+          "mean": 0.744330078793064,
+          "ci95": 0.14556405584921606,
+          "n": 20,
+          "missing": 0
+        },
+        "damping_rmse": {
+          "mean": 0.16394124084565045,
+          "ci95": 0.03432700870706021,
+          "n": 20,
+          "missing": 0
+        }
+      },
+      "neural": {
+        "rmse_deg": {
+          "mean": 0.22558725926188217,
+          "ci95": 0.020731358652141436,
+          "n": 20,
+          "missing": 0
+        },
+        "peak_error_deg": {
+          "mean": 0.8912207517019803,
+          "ci95": 0.16287068239296715,
+          "n": 20,
+          "missing": 0
+        },
+        "p95_abs_error_deg": {
+          "mean": 0.48406975269517594,
+          "ci95": 0.044249330713518414,
+          "n": 20,
+          "missing": 0
+        },
+        "damping_rmse": {
+          "mean": 0.09428126023778746,
+          "ci95": 0.004692051622108917,
+          "n": 20,
+          "missing": 0
+        }
+      }
+    },
+    "load_step": {
+      "baseline": {
+        "rmse_deg": {
+          "mean": 1.215787871920181,
+          "ci95": 0.11564320515282749,
+          "n": 20,
+          "missing": 0
+        },
+        "post_event_rmse_deg": {
+          "mean": 1.5373946973971988,
+          "ci95": 0.15196289725904247,
+          "n": 20,
+          "missing": 0
+        },
+        "peak_error_deg": {
+          "mean": 3.2831961983606135,
+          "ci95": 0.3292398790739251,
+          "n": 20,
+          "missing": 0
+        },
+        "p95_abs_error_deg": {
+          "mean": 2.732193155554381,
+          "ci95": 0.2599179345827412,
+          "n": 20,
+          "missing": 0
+        },
+        "recovery_s": {
+          "mean": 0.6085,
+          "ci95": 0.07245270704324813,
+          "n": 20,
+          "missing": 0
+        },
+        "damping_rmse": {
+          "mean": 0.5523093523695624,
+          "ci95": 0.06629312479231825,
+          "n": 20,
+          "missing": 0
+        },
+        "post_event_damping_rmse": {
+          "mean": 0.6962453293204753,
+          "ci95": 0.08725867108445784,
+          "n": 20,
+          "missing": 0
+        }
+      },
+      "neural": {
+        "rmse_deg": {
+          "mean": 0.30991167782810713,
+          "ci95": 0.02163254423397917,
+          "n": 20,
+          "missing": 0
+        },
+        "post_event_rmse_deg": {
+          "mean": 0.3283318717329018,
+          "ci95": 0.026828408767589913,
+          "n": 20,
+          "missing": 0
+        },
+        "peak_error_deg": {
+          "mean": 1.5437807283552092,
+          "ci95": 0.1429227648580318,
+          "n": 20,
+          "missing": 0
+        },
+        "p95_abs_error_deg": {
+          "mean": 0.7028232110765802,
+          "ci95": 0.07580956556382147,
+          "n": 20,
+          "missing": 0
+        },
+        "recovery_s": {
+          "mean": 0.21050000000000008,
+          "ci95": 0.012105239405011032,
+          "n": 20,
+          "missing": 0
+        },
+        "damping_rmse": {
+          "mean": 0.12231868831005377,
+          "ci95": 0.005067800729673512,
+          "n": 20,
+          "missing": 0
+        },
+        "post_event_damping_rmse": {
+          "mean": 0.13222597187181856,
+          "ci95": 0.004589528143211067,
+          "n": 20,
+          "missing": 0
+        }
+      }
+    },
+    "terrain_change": {
+      "baseline": {
+        "rmse_deg": {
+          "mean": 0.6933290791767925,
+          "ci95": 0.05077413771628165,
+          "n": 20,
+          "missing": 0
+        },
+        "post_event_rmse_deg": {
+          "mean": 0.8416740087374466,
+          "ci95": 0.0641124389583568,
+          "n": 20,
+          "missing": 0
+        },
+        "peak_error_deg": {
+          "mean": 1.9302192233378974,
+          "ci95": 0.14442214578950982,
+          "n": 20,
+          "missing": 0
+        },
+        "p95_abs_error_deg": {
+          "mean": 1.5895459833578525,
+          "ci95": 0.11348543893994797,
+          "n": 20,
+          "missing": 0
+        },
+        "recovery_s": {
+          "mean": 0.47250000000000014,
+          "ci95": 0.060224799053650906,
+          "n": 20,
+          "missing": 0
+        },
+        "damping_rmse": {
+          "mean": 0.6801650673113167,
+          "ci95": 0.07042470695754123,
+          "n": 20,
+          "missing": 0
+        },
+        "post_event_damping_rmse": {
+          "mean": 0.8647078160535047,
+          "ci95": 0.09174344064026846,
+          "n": 20,
+          "missing": 0
+        }
+      },
+      "neural": {
+        "rmse_deg": {
+          "mean": 0.22898130478408557,
+          "ci95": 0.020779284070776564,
+          "n": 20,
+          "missing": 0
+        },
+        "post_event_rmse_deg": {
+          "mean": 0.19022190430343824,
+          "ci95": 0.021508185114990957,
+          "n": 20,
+          "missing": 0
+        },
+        "peak_error_deg": {
+          "mean": 1.152753271532406,
+          "ci95": 0.12885274573156946,
+          "n": 20,
+          "missing": 0
+        },
+        "p95_abs_error_deg": {
+          "mean": 0.5378478226376932,
+          "ci95": 0.06173867458940331,
+          "n": 20,
+          "missing": 0
+        },
+        "recovery_s": {
+          "mean": 0.09449999999999999,
+          "ci95": 0.03567537231023222,
+          "n": 20,
+          "missing": 0
+        },
+        "damping_rmse": {
+          "mean": 0.1376648655690955,
+          "ci95": 0.007232299575101859,
+          "n": 20,
+          "missing": 0
+        },
+        "post_event_damping_rmse": {
+          "mean": 0.1550932042774976,
+          "ci95": 0.008924324547989141,
+          "n": 20,
+          "missing": 0
+        }
+      }
+    }
+  }
+}

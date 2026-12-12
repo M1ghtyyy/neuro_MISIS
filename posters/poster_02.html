@@ -1,0 +1,59 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>NeuroStep · A3</title><style>
+*{box-sizing:border-box} html,body{margin:0;width:420mm;height:297mm;overflow:hidden;background:#e8eef2}
+body{font-family:Arial,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172b3a;font-size:12px;line-height:1.28}
+.poster{width:420mm;height:297mm;background:#fff;overflow:hidden;position:relative}
+.header{display:flex;align-items:center;justify-content:space-between;gap:8mm;flex:none}
+.header img.logo{width:34mm;max-height:13mm;object-fit:contain;object-position:left center}
+.header h1{margin:0;color:#082b54;font-size:34px;line-height:1.04;letter-spacing:-.6px}
+.header .subtitle{margin-top:2mm;color:#607284;font-size:12px}
+.badge{display:inline-block;padding:1.4mm 2.2mm;border-radius:4px;background:#e6f7fb;color:#0868ac;font-size:9px;font-weight:700;letter-spacing:.5px}
+.badge.model{background:#fff3d9;color:#805414;border:1px solid #f0ddb3}
+.card{border:1px solid #dce6ed;border-radius:10px;background:#fff;padding:3mm 3.2mm;min-width:0;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.card h2{font-size:14px;line-height:1.1;color:#0868ac;margin:0 0 2mm;font-weight:700;letter-spacing:.15px}
+.card h2 .num{color:#00a9ce;margin-right:1.5mm}
+.card h3{font-size:11px;color:#082b54;margin:1mm 0}
+.card p{margin:0 0 1.5mm}
+.figure{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.figure img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.small{font-size:10px}.tiny{font-size:8px}.muted{color:#607284}.navy{color:#082b54}.green{color:#118a72}.red{color:#c94747}.orange{color:#b56320}
+.formula{font-family:"DejaVu Sans",Arial,sans-serif;background:#eaf3f8;color:#082b54;border-radius:6px;padding:2mm 2.4mm;margin:1mm 0 2mm;font-size:12px;text-align:center}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:2mm}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm}
+.fact{background:#f5f8fb;border-radius:5px;padding:1.8mm}.fact b{display:block;color:#082b54;font-size:11px}.fact span{color:#607284;font-size:9px}
+.metrics{width:100%;border-collapse:collapse;font-size:9px}.metrics th{background:#082b54;color:#fff;padding:1.2mm;text-align:left}.metrics td{padding:1.1mm;border-bottom:1px solid #e3ebf0}.metrics td:nth-child(n+2){text-align:center}.metrics th:nth-child(n+2){text-align:center}
+.clean-list{margin:0;padding-left:4mm}.clean-list li{margin:0 0 1.2mm;padding-left:.5mm}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm;flex:1;min-height:0}.tri>div{display:flex;flex-direction:column;min-height:0}.tri h3{text-align:center;flex:none;margin:0 0 1mm}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:5mm;color:#607284;font-size:8px;flex:none;padding-top:2mm}
+.result-big{font-size:34px;font-weight:800;color:#00a9ce;line-height:1}.result-label{font-size:9px;color:#607284;margin-top:1mm}
+@page{size:A3 landscape;margin:0}
+@media print{html,body,.poster{background:#fff}.card{break-inside:avoid}}
+
+.poster{display:grid;grid-template-columns:79mm 1fr;background:#f5f8fb}
+.rail{background:#082b54;color:#fff;padding:7mm 6mm;display:flex;flex-direction:column;gap:3mm;overflow:hidden}
+.rail .logo{background:#fff;border-radius:6px;padding:2.5mm;width:43mm;height:17mm;object-fit:contain}
+.rail h1{font-size:27px;line-height:1.07;margin:0;color:#fff;letter-spacing:-.4px}.rail .lead{color:#a9c5d9;font-size:10px}
+.rail-section{border-top:1px solid #28506f;padding-top:2.5mm}.rail-section h2{color:#00a9ce;font-size:10px;letter-spacing:1px;margin:0 0 1.5mm}.rail-section p{font-size:10px;margin:0 0 1mm}.rail-section .formula{background:#0e4774;color:#fff;font-size:10px}
+.rail .result-big{font-size:40px}.rail .result-label{color:#a9c5d9}.rail-nn{height:25mm;background:#fff;border-radius:6px;padding:1.5mm;display:flex;align-items:center;justify-content:center}.rail-nn img{max-width:100%;max-height:100%;object-fit:contain}.rail-foot{margin-top:auto;color:#7f9db6;font-size:8px}
+.main{padding:5mm 6mm 3mm;display:flex;flex-direction:column;gap:3mm;min-width:0;min-height:0}
+.main-head{height:12mm;display:flex;justify-content:space-between;align-items:center;flex:none}.main-head h2{margin:0;color:#082b54;font-size:20px}
+.top-system{height:43mm;flex:none}.notation-row{height:56mm;display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;flex:none}
+.center{flex:1;min-height:0;display:grid;grid-template-columns:1.48fr 1fr;gap:3mm}.bottom{height:46mm;display:grid;grid-template-columns:1.2fr 1fr .85fr;gap:3mm;flex:none}
+.bottom .demo .figure img{width:100%;height:100%;object-fit:contain;object-position:top left;border-radius:4px;border:1px solid #dce6ed}
+.main-footer{font-size:7px;color:#607284;text-align:center;flex:none}
+.card{background:#fff}.results .figure{min-height:30mm}.results .result-big{font-size:28px}
+</style></head><body><main class="poster"><aside class="rail"><img class="logo" src="../assets/misis_logo.png" alt="МИСИС"><div><h1>NeuroStep<br>Data & Control</h1><p class="lead">Система хранения и обработки данных нейросетевого контроллера протеза</p></div>
+    <div class="rail-section"><h2>РЕЗУЛЬТАТ</h2><div class="result-big">−78,6%</div><div class="result-label">RMSE после +50% J · n=20</div><p class="tiny green" style="color:#65dbc4">1,537° → 0,328°</p></div>
+    <div class="rail-section"><h2>ОБЪЕКТ</h2><p>J = 0,055 кг·м² · k = 35 Н·м/рад</p><p>c = 0,4…8,0 Н·м·с/рад · τv = 0,04 с</p><div class="formula">cᵣ = 2√(Jk) + cphase(φ)</div></div>
+    <div class="rail-section"><h2>СОСТОЯНИЕ</h2><p>θ · ω · c · φ · τ · F*z · a</p><p>c₀ · Δĉ · c* · uc · q · age · r · fsafe</p></div>
+    <div class="rail-section"><h2>MLP-КОМПЕНСАТОР</h2><p>32 → 32 ReLU → 16 ReLU → 1</p><p>Окно 200 мс · 50 Гц · |Δĉ| ≤ 2,5</p><p>96 эпизодов · 2 агрегации · без утечки</p><div class="rail-nn"><img src="../assets/figures/nn_mini.png" alt="Архитектура NN"></div></div>
+    <div class="rail-section"><h2>ВЫВОД</h2><p>NN адаптирует демпфирование после изменения объекта. В точном номинале база остаётся предпочтительной.</p></div>
+    <div class="rail-foot">УЧЕБНАЯ МОДЕЛЬ · НЕ ИСПЫТАНИЕ ИЗДЕЛИЯ<br>Seed 20261212 · 6a29a0d519c6…</div></aside><div class="main"><div class="main-head"><h2>От контура управления к доказательству качества</h2><span class="badge model">МОДЕЛЬНЫЕ ДАННЫЕ</span></div><section class="card top-system"><h2>01 · Общий вид системы</h2><div class="figure"><img src="../assets/figures/system_architecture_wide.png" alt=""></div></section><div class="notation-row"><section class="card "><h2>02 · Структура</h2><div class="figure"><img src="../assets/figures/control_mini.png" alt=""></div></section><section class="card "><h2>03 · Автомат</h2><div class="figure"><img src="../assets/figures/fsm_mini.png" alt=""></div></section><section class="card "><h2>04 · DFD</h2><div class="figure"><img src="../assets/figures/dfd_mini.png" alt=""></div></section></div><div class="center"><section class="card "><h2>05 · Бихевиорограмма · 10 каналов · 100 Гц</h2><div class="figure"><img src="../assets/figures/behaviorgram_wide.png" alt=""></div></section><section class="card results"><h2>06 · Сравнение после возмущения</h2><div class="figure"><img src="../assets/figures/comparison.png" alt=""></div><table class="metrics"><tr><th>После события</th><th>Без NN</th><th>С NN</th><th>Δ</th></tr>
+<tr><td>Нагрузка · RMSE, °</td><td>1,537±0,152</td><td>0,328±0,027</td><td class="green"><b>−78,6%</b></td></tr>
+<tr><td>Нагрузка · возврат, с</td><td>0,609</td><td>0,211</td><td class="green"><b>−65,4%</b></td></tr>
+<tr><td>Опора · RMSE, °</td><td>0,842±0,064</td><td>0,190±0,022</td><td class="green"><b>−77,4%</b></td></tr>
+<tr><td>Опора · возврат, с</td><td>0,473</td><td>0,095</td><td class="green"><b>−80,0%</b></td></tr></table></section></div><div class="bottom"><section class="card demo"><h2>07 · Демо-интерфейс</h2><div class="figure"><img src="../assets/ui_preview.png" alt="Демо NeuroStep"></div><p class="tiny muted" style="margin-top:1mm">5 сценариев · representative-эпизоды · playback · read-only API · график выше: n=20</p></section><section class="card "><h2>08 · Ошибки и реакция</h2><ul class="clean-list small"><li><b>Дрейф гироскопа:</b> невязка → Δc = 0 · 0,38 с.</li>
+<li><b>Потеря пакетов:</b> age &gt; 45 мс → watchdog → восстановление.</li>
+<li><b>Насыщение:</b> c* ≠ uc → anti-windup и журнал реализации.</li>
+<li><b>Утечка split:</b> групповые границы эпизодов.</li>
+<li><b>Точный номинал · один эпизод:</b> RMSE 0,110° без NN и 0,133° с NN; это не вывод по всей серии.</li></ul></section><section class="card "><h2>09 · Вывод</h2><div class="big">NN помогает при изменении J и k,<br>а не «всегда и везде».</div>
+<p>Она корректирует c* в сторону cᵣ = 2√(Jk) + cphase(φ) по последним 200 мс. PID и локальная защита не заменяются.</p>
+<p><b>Следующий этап:</b> HIL, целевой микроконтроллер, контактная модель и стенд.</p></section></div><div class="main-footer">Chen et al., KDD’19: синхронизация · пропуски · групповой split · воспроизводимость · UI не участвует в управлении приводом</div></div></main></body></html>
